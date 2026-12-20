@@ -1,0 +1,249 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #0a192f;
+  color: #8090c4;
+
+}
+a {
+    text-decoration: none;
+    color: #e09567;
+    padding: 5px;
+}
+P {
+    COLOR: #501e00;
+    font-family: "Tiny5 Duo", sans-serif;
+}
+nav {
+    padding: 20px;
+    background-color: #dfac65;
+    display: flex;
+    justify-content: space-between;
+}
+.ul {
+    font-size: 20px;
+    color: #501e00;
+    text-decoration: none;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+    padding: 0;
+    margin: 10;
+    list-style: none;
+    gap: 30px;
+    display: flex;
+}
+
+.name {
+    font-size: 30px;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+
+.intro-text {
+    font-size: 30px;
+    color: #501e00;
+    background-color: bisque;
+    text-decoration: none;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    background-color: bisque;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.name1 {
+    font-size: 50px;
+    margin-top: 0px;
+    padding-top: 160px;
+    margin-bottom: 50px;
+
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+.name2 {
+    font-size: 40px;
+    margin-top: 0px;
+    padding-top: 0px;
+    margin-bottom: 20px;
+
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+
+
+#element {
+    font-size: 30px;
+    color: #501e00;
+    text-decoration: none;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+
+#element2 {
+    font-size: 30px;
+    color: #260f01;
+    text-decoration: none;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+
+.about {
+    background-color: bisque;
+}
+
+
+.boss {
+    display: flex;
+    flex-direction: row 2/1;
+}
+.pro-box {
+    border: 2px solid black;
+    height: fit-content;
+    width: fit-content;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: #000000;
+    text-decoration: none;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+}
+.com:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.projects {
+    background-color: #edd488;
+    Width: 100%;
+    height: fit-content;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+}
+.project-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.one {
+    background-color: rgb(244, 139, 244);
+}
+.two {
+    background-color: rgb(139, 244, 244);
+}
+.three {
+    background-color: rgb(244, 244, 139);
+}
+.project-title {
+    font-size: 30px;
+    color: #271910;
+    text-decoration: none;
+    font-family: "Tiny5 Duo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100,
+        "BLED" 0,
+        "JITT" 0,
+        "ROND" 0;
+    justify-content: center;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 130px;
+    padding-bottom: 20px;
+}
+.about-project {
+    
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.demo {
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #501e00;
+}
