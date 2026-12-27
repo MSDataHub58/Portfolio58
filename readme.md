@@ -4,7 +4,7 @@ this project is remake of [ahan patel](https://aahanpatel2312.github.io/portfoli
 
 
 
-##screen shots
+## screen shots
 
 **BEFORE**
 ![before](https://github.com/MSDataHub58/Portfolio58/blob/2de73989cdfc0bd8460434c8bc6b7c02fa8cfbf1/Screenshot%202026-12-27%20185909.png)
@@ -18,7 +18,7 @@ this project is remake of [ahan patel](https://aahanpatel2312.github.io/portfoli
 
 
 
-##SECTIONS
+## SECTIONS
 
 **About:** about my self
 
@@ -51,6 +51,6 @@ Nature/
    ```
 2. Open `index.html` directly in any modern web browser (or use VS Code **Live Server**).
 
-##Creater
+## Creater
 
 *By shabi*
