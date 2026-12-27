@@ -1,9 +1,9 @@
 # [Portfolio58](https://msdatahub58.github.io/Portfolio58/)
 
-**this project is remake of [ahan patel](https://aahanpatel2312.github.io/portfolio/) 
+this project is remake of [ahan patel](https://aahanpatel2312.github.io/portfolio/) 
 
 
-**screen shots**
+*screen shots*
 
 **BEFORE**
 ![before](https://github.com/MSDataHub58/Portfolio58/blob/2de73989cdfc0bd8460434c8bc6b7c02fa8cfbf1/Screenshot%202026-12-27%20185909.png)
