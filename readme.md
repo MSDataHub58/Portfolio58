@@ -11,10 +11,9 @@
 **AFTER**
 ![after](https://github.com/MSDataHub58/Portfolio58/blob/4494359b9bc40718c7b4927660ffec9379a36337/Screenshot%202026-12-27%20185936.png)
 
- I just convert it in my project my portfolio by improving the css, styling, and adding more details. this project is for cont.d Hack Club Program 
+ in this remake i change the layout of to make it completely mine by giving a new look and adding detail. this project is for cont.d Hack Club Program 
 
 **Tech used**
-
 
 I use html, css and typed.js 
 
