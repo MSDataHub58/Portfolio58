@@ -17,6 +17,18 @@ this project is remake of [ahan patel](https://aahanpatel2312.github.io/portfoli
 
 
 
+**SECTIONS**
+
+**About:** about my self
+
+
+**Projects:** my projects, live demo and GitHub repo links
+
+
+**Contact:** in this section i added some ways to contact me
+
+
+
 **Tech used**
 
 I use html, css and typed.js 
